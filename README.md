@@ -1,5 +1,7 @@
 # HistoryGPT
 
+[![CI](https://github.com/QuantumApple99/HistoryGPT/actions/workflows/ci.yml/badge.svg)](https://github.com/QuantumApple99/HistoryGPT/actions/workflows/ci.yml)
+
 A language model that writes English in the style of a chosen period (1500–1899), plus a small web app to chat with it. For example, *"Write a letter about the plague, as if it was written in the 17th century."*
 
 **Status: rebuilding after an honest look at v1.** v1 fine-tuned GPT-3.5 on 82 passages and had no real evaluation; the problems are listed below. v2 is being rebuilt data-first:
