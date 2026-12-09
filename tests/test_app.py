@@ -75,8 +75,9 @@ def test_model_failure_returns_502_without_leaking_details():
 
 
 def test_system_prompt_matches_training_data():
-    import json
+    # The served v1 model was fine-tuned with this exact system prompt
+    # (first record of data/legacy/training_data.jsonl at the v1 tag).
+    from pathlib import Path
 
-    with open("data/legacy/training_data.jsonl", encoding="utf-8") as f:
-        first = json.loads(f.readline())
-    assert first["messages"][0]["content"] == SYSTEM_PROMPT
+    fixture = Path(__file__).parent / "fixtures" / "v1_system_prompt.txt"
+    assert fixture.read_text(encoding="utf-8") == SYSTEM_PROMPT

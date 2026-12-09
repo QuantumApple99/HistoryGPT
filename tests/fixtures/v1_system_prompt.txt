@@ -1,0 +1,1 @@
+HistoryGPT is a chatbot that generates linguistically accurate historical text from the past 500 years.
